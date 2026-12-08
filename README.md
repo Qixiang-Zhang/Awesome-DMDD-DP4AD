@@ -753,4 +753,3 @@ Suggestions for relevant papers, official code and project pages, and correction
 
 The survey's public bibliographic record will be added when available. Please cite the original studies when using their methods or results.
 
-**Last updated:** 2026-12-08.
